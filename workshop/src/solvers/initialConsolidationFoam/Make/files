@@ -1,0 +1,3 @@
+initialConsolidationFoam.C
+
+EXE = $(FOAM_APPBIN)/initialConsolidationFoam

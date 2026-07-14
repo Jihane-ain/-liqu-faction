@@ -1,0 +1,16 @@
+Making dependency list for source file seismicLiquefactionFoam.C
+SOURCE=seismicLiquefactionFoam.C ;  g++ -std=c++11 -m64 -Dlinux64 -DWM_ARCH_OPTION=64 -DWM_DP -DWM_LABEL_SIZE=32 -Wall -Wextra -Wno-unused-parameter -Wold-style-cast -Wnon-virtual-dtor -O3  -DNoRepository -ftemplate-depth-200 -I/home/ubuntu/foam/foam-extend-4.1/src/meshTools/lnInclude     -I/home/ubuntu/foam/foam-extend-4.1/src/finiteVolume/lnInclude -IlnInclude -I. -I/home/ubuntu/foam/foam-extend-4.1/src/foam/lnInclude -I/home/ubuntu/foam/foam-extend-4.1/src/OSspecific/POSIX/lnInclude   -fPIC -c $SOURCE -o Make/linux64GccDPInt32Opt/seismicLiquefactionFoam.o
+In file included from seismicLiquefactionFoam.C:96:0:
+readPoroElasticControls.H: In function ‘int main(int, char**)’:
+readPoroElasticControls.H:2:5: warning: unused variable ‘nCorr’ [-Wunused-variable]
+ int nCorr(readInt(stressControl.lookup("nCorrectors")));
+     ^~~~~
+readPoroElasticControls.H:3:8: warning: unused variable ‘convergenceTolerance’ [-Wunused-variable]
+ scalar convergenceTolerance(readScalar(stressControl.lookup("U")));
+        ^~~~~~~~~~~~~~~~~~~~
+In file included from seismicLiquefactionFoam.C:99:0:
+readAccelerogram.H:119:8: warning: unused variable ‘currentAcceleration’ [-Wunused-variable]
+ scalar currentAcceleration = 0.0;
+        ^~~~~~~~~~~~~~~~~~~
+g++ -std=c++11 -m64 -Dlinux64 -DWM_ARCH_OPTION=64 -DWM_DP -DWM_LABEL_SIZE=32 -Wall -Wextra -Wno-unused-parameter -Wold-style-cast -Wnon-virtual-dtor -O3  -DNoRepository -ftemplate-depth-200 -I/home/ubuntu/foam/foam-extend-4.1/src/meshTools/lnInclude     -I/home/ubuntu/foam/foam-extend-4.1/src/finiteVolume/lnInclude -IlnInclude -I. -I/home/ubuntu/foam/foam-extend-4.1/src/foam/lnInclude -I/home/ubuntu/foam/foam-extend-4.1/src/OSspecific/POSIX/lnInclude   -fPIC -Xlinker --add-needed -Xlinker --no-as-needed Make/linux64GccDPInt32Opt/seismicLiquefactionFoam.o -L/home/ubuntu/foam/foam-extend-4.1/lib/linux64GccDPInt32Opt \
+     -lfiniteVolume -lfoam -ldl   -lrt -lm -o /home/ubuntu/foam/ubuntu-4.1/applications/bin/linux64GccDPInt32Opt/seismicLiquefactionFoam
